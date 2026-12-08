@@ -1,4 +1,4 @@
-FROM        python:3.15.2-alpine@sha256:0f9552bb28711333da16915ec146f5e6bb44a7fdac9ced15dc17c2e0206346dd
+FROM        python:3.15.2-alpine@sha256:730e98cd3e2b865e159a374ae3297bb811cee716e94bb027865e53ea805b4614
 
 # renovate: datasource=repology depName=alpine_3_24/gcc versioning=loose
 ARG         GCC_VERSION="15.2.0-r5"
