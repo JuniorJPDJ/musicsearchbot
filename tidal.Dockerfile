@@ -1,17 +1,17 @@
 FROM        python:3.15.3-alpine@sha256:13776e2caf0d34b5e76aedb7cec8682d4912b694e2cfda15ec7391124c1d211b
 
 # renovate: datasource=repology depName=alpine_3_25/gcc versioning=loose
-ARG         GCC_VERSION="15.2.0-r5"
+ARG         GCC_VERSION="15.2.0-r9"
 # renovate: datasource=repology depName=alpine_3_25/build-base versioning=loose
 ARG         BUILD_BASE_VERSION="0.5-r4"
 # renovate: datasource=repology depName=alpine_3_25/libffi-dev versioning=loose
-ARG         LIBFFI_VERSION="3.8.2-r0"
+ARG         LIBFFI_VERSION="3.8.3-r0"
 # renovate: datasource=repology depName=alpine_3_25/libretls-dev versioning=loose
 ARG         LIBRETLS_VERSION="3.8.1-r0"
 # renovate: datasource=repology depName=alpine_3_25/cargo versioning=loose
-ARG         CARGO_VERSION="1.96.1-r0"
+ARG         CARGO_VERSION="1.100.1-r0"
 # renovate: datasource=repology depName=alpine_3_25/cmake versioning=loose
-ARG         CMAKE_VERSION="4.2.3-r0"
+ARG         CMAKE_VERSION="4.3.4-r0"
 
 ARG         TARGETPLATFORM
 
